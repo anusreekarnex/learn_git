@@ -1,1 +1,10 @@
 This is a sample file created for testing git first commit.
+
+
+sample lines
+git init
+git status
+git add <filename>
+git commit -m <message>
+git log
+
