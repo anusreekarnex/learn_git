@@ -1,0 +1,9 @@
+Hi
+This is a new file
+
+git remote add <hubname> <url>
+    git remote add origin < link >
+git push <hubname> <branch>
+    git push origin master
+
+
